@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+        let heading = document.getElementById("heading");
+        let withTextBtn = document.getElementById("withTextBtn"); 
+        
+         withTextBtn.addEventListener("click", function () {
+           heading.textContent = "Text changed!";
+         });
+         });
+    </script>
+
+    <title>Hello World</title>
+       <style>
+           h1 { color: blue; }
+       </style>
+</head>
+<body>
+    <h1 id="heading">Hello, world!</h1>
+    <Button id="withTextBtn">Click me!</Button>
+    
+</body>
+</html>
