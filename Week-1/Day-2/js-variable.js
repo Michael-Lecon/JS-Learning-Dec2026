@@ -1,69 +1,69 @@
-/*
-Developer: Michael Lecon
-(Multi-line comment)
-*/
-// (Single-line comment) Day-2 Variables
-/* In JavaScript, variables are used to store values. You can declare variables using var, let, or const.
+// Developer: Michael Lecon
 
-** let ** is used to declare variables that have a block scope. let can be reassigned within its block scope. An example of this would be:
-*/
+// Day-2 Variables
+ // In JavaScript, variables are used to store values. You can declare variables using var, let, or const.
 
-let myvariable = 10 ;         // This is a changeable variable, that i can insert different value as I code.
-myVariable = 20; // This is allowed.
+ // "let"
+         // "let" is used to declare a variable whose value can be change later.
+       
+         // If I declare it in a block, I can use its name only in that block.
+         // This example shows what it means to reassign a value.
+       
+         let myVariable = 10; // I create a variable named myVariable and give  it the value 10.
+         myVariable = 20;     // I give that same variable a new value: 20.
 
-//Explain why? // This is a changeable variable, that i can insert different value as i code.
+        // Explain why? // I can change myVariable from 10 to 20 because i declared myVariable as 10 with "let". The name of the variable stays the same but the value changes.
 
-/*
-** const means constant**
+ 
+   //"const"means constant
 
-const is used to declare variables that a block scope and cannot be reassigned.
-const is preferred when you want to create a variable that should not be reassigned.
-const can be reassigned only if it is an object or array, but the reference itself cannot be changed.
+         // I use a const variable to declare a block-scope variable i cant reassign.
+         // I preffer const when i do not want the variable to be reassigned.
+         // With const i can change the content of an object or array, but the variable still refers to the same one.
 
-an example of this would be:
-*/
-// using const in an array
+         // Example
 
-const myArray = [1, 2, 3,];  // an array has brackets *hint*
-        // index; 0 1 2 ...
-console.log(myArray);
+         const myArray = [1, 2, 3,];  // I give the name myArray to a list containing 1,2 and 3. The brackets mark the list. const means myArray will keep reffering to this same list.
+         console.log(myArray); // This prints my array so i can see its values 1,2,3.
 
-myArray.push(4); // This is allowed. // .push allows you to insert a new value into the end of the array.
-myArray = [5, 6, 7] ; // This will throw an error..  but why?
-// It will display this error in the terminal output: TypeError: Assignment to constant variable.
+         myArray.push(4); // This means Add 4 to the end of myArray so that now it holds 1,2,3,4.
+         myArray = [5, 6, 7] ; // Error i cant assin myArray to a new list because i used const.
 
-// using const in a basic variable
+         // using const in a basic variable
 
-const HRPlatoon = 23;
+         const HRPlatoon = 23; // I give HRPlatoon the value 23. And because i used const, i can not reassign its value
+         
+         // Example
+         const HRPlatoon = 12; // This will result in an error because I used const, so I can’t change HRPlatoon’s value from 23 to 12.
 
-// const HRPlatoon = 12; // This will always result in an error, due to the conditions of const not allowing to be reassigned(declared again).
 
-// Aconst declares a variable the same way as let, but it doesnt allow you to reassign it to another value.
+         // A const declares a variable the same way as let, but i cant reassign its value.
 
-/*
-var is used to declare variables thaty have a function scope or global scope if declared outside a function.
-var is deprecated in modern JavaScript in favor of let and const.
-the reason is that var can lead to unexpected behavior due to its function/global scope.
+   //var means variable 
+   
+         // I use "var" to create a named variable. i can give it a value and change that value later.
+         // A variable i decalre with "var" in an "if" block can still be used after the closing brace. This could surprise me if I expected the variable to stay in that block. With "let" or "const", the variable stays in the block where i declared it.
 
-An example of this would be:
-*/
+         // Example
+         var myVar = 30; // This creates "myVar" and sets its value to 30. Since  "var" to declare "myVar" I will be able to change the value later.
+         myVar = 23; // This is allowed because i declared myVar with "var" in the line above so i can change my value from 30 to 23 just by typing "myVar = 23".
+        
+         // Variable declaration examples:
 
-var myVar = 30;
-myVar = 23; // This is allowed but why?
+          var name = "John"; // name is the variable. "John" is its value.
+          var name2 = ["John", "Chris", "Mike", "Sam", "Brandon", "Buddy"]; // Six names, at indexes 0 through 5.
+          let age = 35; // I can give age a new value later. I could later write age = 36
+          const country = "USA"; // When my code reads country late, it gets the text "USA", The keyward "const" does not let me give "country" a different value later on.
 
-// Variable declaration examples:
+         // This is a local scope
+          function ageAccess () {
+         Access = myVar - currentYear ;
+         console.log(Access);
+         }
+         // If i call this function the calculation fails because i have not defined currentYear with a value. To make access local to this function, i also need to declare it here with the "let" or "const" variable.
 
-var name = "John"; // Global Scope being used
-var name2 = ["John", "Chris", "Mike", "Sam", "Brandon", "Buddy"]; // Individual, index of 5 (0, 1, 2, 3, 4, 5)
-let age = 35; // Block scope being used
-const country = "USA" // Block scope , with constant (const) Value.
-
-function ageAccess () {
-       Access = myVar - currentYear ;
-       console.log(Access);
-}
-
-function nameVerify () {
-     Verification = name2(user.input) // user.input is only (0-5) use index as ID#..
-     console.log(nameVerify);
-}
+         // This is a local scope as well
+         function nameVerify () {
+         Verification = name2(user.input) // I use the user's number as the index to pick a name from the list I stored in name2 above.
+         console.log(nameVerify); // When this line runs, it shows the function itself in the console.
+         }
