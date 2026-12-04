@@ -1,2 +1,1 @@
-/*  My name is Michael Lecon */
-
+/* My name is Michael Lecon */
